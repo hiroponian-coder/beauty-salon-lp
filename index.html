@@ -3,7 +3,9 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Bellezza Spa | 極上の癒やしと美しさを</title>
+    <meta name="description" content="Bellezza Spa - 東京・青山でリピート率95%を誇る完全個室の美容エステサロン。新規限定20%OFFキャンペーン実施中。">
+    <meta name="keywords" content="エステ, 美容サロン, 青山, フェイシャル, アロマセラピー, 完全個室">
+    <title>Bellezza Spa | 青山の隠れ家エステサロン | リピート率95%の極上体験</title>
     <script src="https://cdn.tailwindcss.com"></script>
     <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@300;400;700&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
     <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
@@ -16,6 +18,7 @@
                             gold: '#C5A059',
                             light: '#F9F6F1',
                             dark: '#2C2C2C',
+                            accent: '#D4AF37',
                         }
                     },
                     fontFamily: {
@@ -27,145 +30,312 @@
         }
     </script>
     <style>
-        body { overflow-x: hidden; }
+        body { overflow-x: hidden; scroll-behavior: smooth; }
         .parallax {
             background-attachment: fixed;
             background-position: center;
             background-repeat: no-repeat;
             background-size: cover;
         }
+        .text-gradient {
+            background: linear-gradient(to right, #C5A059, #D4AF37);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
     </style>
 </head>
 <body class="bg-brand-light font-sans text-brand-dark leading-relaxed">
 
     <!-- Header -->
-    <header class="fixed w-full z-50 bg-white/80 backdrop-blur-md border-b border-brand-gold/20 h-20 flex items-center">
+    <header class="fixed w-full z-50 bg-white/90 backdrop-blur-md border-b border-brand-gold/10 h-20 flex items-center">
         <div class="container mx-auto px-6 flex justify-between items-center">
             <h1 class="font-serif text-2xl tracking-widest font-bold text-brand-gold">BELLEZZA SPA</h1>
-            <nav class="hidden md:flex space-x-8 text-sm tracking-widest">
+            <nav class="hidden md:flex space-x-8 text-xs tracking-[0.2em] font-bold">
+                <a href="#problem" class="hover:text-brand-gold transition-colors">PROBLEM</a>
                 <a href="#concept" class="hover:text-brand-gold transition-colors">CONCEPT</a>
                 <a href="#menu" class="hover:text-brand-gold transition-colors">MENU</a>
-                <a href="#interior" class="hover:text-brand-gold transition-colors">INTERIOR</a>
-                <a href="#contact" class="px-6 py-2 bg-brand-gold text-white rounded-full hover:bg-brand-dark transition-all duration-300">BOOK NOW</a>
+                <a href="#voice" class="hover:text-brand-gold transition-colors">VOICE</a>
+                <a href="#contact" class="px-8 py-3 bg-brand-gold text-white rounded-full hover:shadow-lg hover:bg-brand-dark transition-all duration-300">BOOK NOW</a>
             </nav>
         </div>
     </header>
 
-    <main class="pt-20"> <!-- Header height offset -->
+    <main class="pt-20">
 
-        <!-- Hero -->
-        <section class="relative h-[90vh] flex items-center justify-center overflow-hidden">
-            <img src="./images/hero.jpg" alt="Hero" class="absolute w-full h-full object-cover scale-105">
-            <div class="absolute inset-0 bg-black/30"></div>
+        <!-- Hero Section with Offer -->
+        <section class="relative h-[95vh] flex items-center justify-center overflow-hidden">
+            <img src="./images/hero.jpg" alt="リラックスする女性" class="absolute w-full h-full object-cover scale-105">
+            <div class="absolute inset-0 bg-black/40"></div>
             <div class="relative z-10 text-center text-white px-6" data-aos="fade-up">
-                <span class="font-serif italic text-xl mb-4 block">Rejuvenate Your Soul</span>
-                <h2 class="text-4xl md:text-6xl font-serif mb-8 tracking-wider">真実の美しさは、<br>心からの解放から。</h2>
-                <a href="#contact" class="inline-block px-10 py-4 bg-brand-gold text-white rounded-full hover:bg-white hover:text-brand-gold transition-all duration-500 font-bold tracking-widest">ご予約はこちら</a>
+                <div class="inline-block border border-brand-gold px-6 py-2 mb-6 tracking-[0.3em] text-sm uppercase">Aoyama, Tokyo</div>
+                <h2 class="text-4xl md:text-7xl font-serif mb-8 tracking-widest leading-tight">
+                    鏡を見るのが<br class="md:hidden"><span class="text-gradient">楽しみに変わる</span>。
+                </h2>
+                <p class="text-lg md:text-xl mb-12 font-light tracking-widest">リピート率95%が証明する、独自の肌再生プログラム</p>
+                
+                <!-- Campaign Badge -->
+                <div class="bg-white/10 backdrop-blur-md border border-white/20 p-6 rounded-2xl max-w-sm mx-auto mb-8">
+                    <p class="text-brand-gold font-bold text-sm mb-2">【期間限定】新規オープン記念</p>
+                    <p class="text-2xl font-serif mb-4 text-white">全メニュー <span class="text-3xl font-bold">20% OFF</span></p>
+                    <a href="#contact" class="block w-full py-4 bg-brand-gold hover:bg-white hover:text-brand-gold text-white font-bold rounded-full transition-all duration-500 shadow-xl">まずは空き状況を確認する</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Stats Section -->
+        <section class="py-12 bg-brand-dark text-white">
+            <div class="container mx-auto px-6">
+                <div class="grid grid-cols-2 md:grid-cols-4 gap-8 text-center">
+                    <div data-aos="fade-up" data-aos-delay="100">
+                        <p class="text-3xl font-serif text-brand-gold">95%</p>
+                        <p class="text-xs tracking-tighter text-gray-400">リピート率</p>
+                    </div>
+                    <div data-aos="fade-up" data-aos-delay="200">
+                        <p class="text-3xl font-serif text-brand-gold">1,200+</p>
+                        <p class="text-xs tracking-tighter text-gray-400">年間来店者数</p>
+                    </div>
+                    <div data-aos="fade-up" data-aos-delay="300">
+                        <p class="text-3xl font-serif text-brand-gold">10 yrs</p>
+                        <p class="text-xs tracking-tighter text-gray-400">セラピスト平均経験</p>
+                    </div>
+                    <div data-aos="fade-up" data-aos-delay="400">
+                        <p class="text-3xl font-serif text-brand-gold">No.1</p>
+                        <p class="text-xs tracking-tighter text-gray-400">地域満足度</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Problem Section (共感) -->
+        <section id="problem" class="py-24 bg-white">
+            <div class="container mx-auto px-6">
+                <div class="max-w-3xl mx-auto text-center mb-16" data-aos="fade-up">
+                    <h3 class="text-2xl md:text-3xl font-serif mb-6">こんなお悩み、ありませんか？</h3>
+                    <div class="w-16 h-[2px] bg-brand-gold mx-auto"></div>
+                </div>
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                    <div class="p-8 border border-gray-100 rounded-3xl hover:border-brand-gold/30 transition-all text-center" data-aos="fade-up" data-aos-delay="100">
+                        <p class="text-brand-gold text-4xl mb-4 font-serif">01</p>
+                        <p class="font-bold mb-4">肌のくすみ・ハリ不足</p>
+                        <p class="text-sm text-gray-500">最近、顔色が暗く見える。昔のようなハリがなくなってきたと感じる。</p>
+                    </div>
+                    <div class="p-8 border border-gray-100 rounded-3xl hover:border-brand-gold/30 transition-all text-center" data-aos="fade-up" data-aos-delay="200">
+                        <p class="text-brand-gold text-4xl mb-4 font-serif">02</p>
+                        <p class="font-bold mb-4">忙しくて自分を後回し</p>
+                        <p class="text-sm text-gray-500">仕事や育児で、本当はもっと自分をケアしたいのに時間がない。</p>
+                    </div>
+                    <div class="p-8 border border-gray-100 rounded-3xl hover:border-brand-gold/30 transition-all text-center" data-aos="fade-up" data-aos-delay="300">
+                        <p class="text-brand-gold text-4xl mb-4 font-serif">03</p>
+                        <p class="font-bold mb-4">自分に合うサロンが不明</p>
+                        <p class="text-sm text-gray-500">どこに行っても同じような施術。自分だけの特別なケアをしてほしい。</p>
+                    </div>
+                </div>
+                <div class="text-center mt-16" data-aos="zoom-in">
+                    <p class="text-xl font-serif italic text-brand-gold">Bellezza Spaが、そのお悩みすべて解決します。</p>
+                </div>
             </div>
         </section>
 
         <!-- Concept -->
-        <section id="concept" class="py-24 bg-white">
+        <section id="concept" class="py-24 bg-brand-light overflow-hidden">
             <div class="container mx-auto px-6">
-                <div class="flex flex-col md:flex-row items-center gap-16">
-                    <div class="md:w-1/2" data-aos="fade-right">
-                        <img src="./images/message.jpg" alt="Concept" class="rounded-tl-[100px] rounded-br-[100px] shadow-2xl">
+                <div class="flex flex-col md:flex-row items-center gap-20">
+                    <div class="md:w-1/2 relative" data-aos="fade-right">
+                        <img src="./images/message.jpg" alt="サロンのこだわり" class="rounded-2xl shadow-2xl relative z-10">
+                        <div class="absolute -top-10 -left-10 w-40 h-40 bg-brand-gold/10 rounded-full blur-3xl"></div>
+                        <div class="absolute -bottom-10 -right-10 w-40 h-40 bg-brand-gold/10 rounded-full blur-3xl"></div>
                     </div>
                     <div class="md:w-1/2" data-aos="fade-left">
                         <span class="text-brand-gold font-serif italic text-lg mb-2 block">Our Concept</span>
-                        <h3 class="text-3xl font-serif mb-6">日常を忘れ、<br>本来の自分に還る場所。</h3>
-                        <p class="text-gray-600 mb-8">
-                            Bellezza Spaは、都会の喧騒から離れた隠れ家のような空間。厳選されたオーガニックオイルと、熟練のセラピストによるオールハンドの施術で、心と身体を芯から解きほぐします。
+                        <h3 class="text-3xl md:text-4xl font-serif mb-8 leading-snug">
+                            10年後の肌が、<br>今よりもっと好きになる。
+                        </h3>
+                        <p class="text-gray-600 mb-8 leading-loose">
+                            当サロンでは、一時的な美しさではなく「持続する美」を追求しています。厳選された最高級オーガニック製品と、解剖学に基づいた独自のハンド技術。お客様お一人おひとりの肌質やライフスタイルに寄り添い、最適なプランをご提案します。
                         </p>
-                        <div class="flex gap-4">
-                            <div class="w-12 h-[1px] bg-brand-gold mt-4"></div>
-                            <p class="font-serif italic text-brand-gold">Est. 2010 Tokyo</p>
+                        <ul class="space-y-4 mb-10">
+                            <li class="flex items-center gap-4 text-sm font-bold">
+                                <span class="w-2 h-2 bg-brand-gold rounded-full"></span>
+                                完全個室のプライベート空間
+                            </li>
+                            <li class="flex items-center gap-4 text-sm font-bold">
+                                <span class="w-2 h-2 bg-brand-gold rounded-full"></span>
+                                厳選された100%オーガニックオイル
+                            </li>
+                            <li class="flex items-center gap-4 text-sm font-bold">
+                                <span class="w-2 h-2 bg-brand-gold rounded-full"></span>
+                                熟練したトップセラピストが担当
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Menu & Pricing (Table style) -->
+        <section id="menu" class="py-24 bg-white">
+            <div class="container mx-auto px-6">
+                <div class="text-center mb-16" data-aos="fade-up">
+                    <h3 class="text-4xl font-serif mb-4">Treatment Menu</h3>
+                    <p class="text-brand-gold font-serif italic mb-10">価格はすべて税込表記です</p>
+                </div>
+                
+                <div class="max-w-4xl mx-auto space-y-6" data-aos="fade-up">
+                    <!-- Menu Row 1 -->
+                    <div class="group flex flex-col md:flex-row items-center gap-8 p-6 border-b border-gray-100 hover:bg-brand-light transition-all rounded-xl">
+                        <img src="./images/treatment.jpg" alt="アロマセラピー" class="w-24 h-24 rounded-full object-cover border-2 border-brand-gold">
+                        <div class="flex-grow text-center md:text-left">
+                            <h4 class="text-xl font-bold mb-1">アロマセラピー・フルボディ</h4>
+                            <p class="text-xs text-gray-400">心身の緊張を解きほぐす、当サロン1番人気のコース。</p>
+                        </div>
+                        <div class="text-center md:text-right">
+                            <p class="text-sm text-gray-400 line-through">¥12,000</p>
+                            <p class="text-2xl font-serif text-brand-gold font-bold">¥9,600 <span class="text-xs font-sans tracking-tight">/ 60min</span></p>
+                        </div>
+                    </div>
+                    <!-- Menu Row 2 -->
+                    <div class="group flex flex-col md:flex-row items-center gap-8 p-6 border-b border-gray-100 hover:bg-brand-light transition-all rounded-xl">
+                        <img src="./images/products.jpg" alt="フェイシャル" class="w-24 h-24 rounded-full object-cover border-2 border-brand-gold">
+                        <div class="flex-grow text-center md:text-left">
+                            <h4 class="text-xl font-bold mb-1">深層肌再生フェイシャル</h4>
+                            <p class="text-xs text-gray-400">毛穴・くすみを根本からケアし、内側から輝く肌へ。</p>
+                        </div>
+                        <div class="text-center md:text-right">
+                            <p class="text-sm text-gray-400 line-through">¥15,000</p>
+                            <p class="text-2xl font-serif text-brand-gold font-bold">¥12,000 <span class="text-xs font-sans tracking-tight">/ 75min</span></p>
+                        </div>
+                    </div>
+                    <!-- Menu Row 3 -->
+                    <div class="group flex flex-col md:flex-row items-center gap-8 p-6 border-b border-gray-100 hover:bg-brand-light transition-all rounded-xl">
+                        <img src="./images/interior.jpg" alt="トータルケア" class="w-24 h-24 rounded-full object-cover border-2 border-brand-gold">
+                        <div class="flex-grow text-center md:text-left">
+                            <h4 class="text-xl font-bold mb-1">究極のラグジュアリー・トータルケア</h4>
+                            <p class="text-xs text-gray-400">自分へのご褒美に。全身と顔を網羅した最高級コース。</p>
+                        </div>
+                        <div class="text-center md:text-right">
+                            <p class="text-sm text-gray-400 line-through">¥22,000</p>
+                            <p class="text-2xl font-serif text-brand-gold font-bold">¥17,600 <span class="text-xs font-sans tracking-tight">/ 120min</span></p>
                         </div>
                     </div>
                 </div>
             </div>
         </section>
 
-        <!-- Menu -->
-        <section id="menu" class="py-24 bg-brand-light">
-            <div class="container mx-auto px-6 text-center mb-16" data-aos="fade-up">
-                <h3 class="text-4xl font-serif mb-4">Treatment Menu</h3>
-                <p class="text-brand-gold font-serif italic">Signature Experiences</p>
-            </div>
-            <div class="container mx-auto px-6 grid grid-cols-1 md:grid-cols-3 gap-10">
-                <!-- Menu Item 1 -->
-                <div class="bg-white p-8 rounded-2xl shadow-sm hover:shadow-xl transition-shadow group" data-aos="fade-up" data-aos-delay="100">
-                    <div class="overflow-hidden rounded-xl mb-6">
-                        <img src="./images/treatment.jpg" alt="Aroma Therapy" class="w-full h-48 object-cover group-hover:scale-110 transition-transform duration-500">
-                    </div>
-                    <h4 class="text-xl font-bold mb-4">アロマセラピー</h4>
-                    <p class="text-gray-600 text-sm mb-6">5種の精油からお好みをチョイス。極上のリラックスタイムを。</p>
-                    <p class="text-brand-gold font-serif text-lg">¥12,000 / 60min</p>
+        <!-- Customer Voice -->
+        <section id="voice" class="py-24 bg-brand-light">
+            <div class="container mx-auto px-6">
+                <div class="text-center mb-16" data-aos="fade-up">
+                    <h3 class="text-4xl font-serif mb-4">Customer's Voice</h3>
+                    <p class="text-brand-gold font-serif italic">喜びの声をいただきました</p>
                 </div>
-                <!-- Menu Item 2 -->
-                <div class="bg-white p-8 rounded-2xl shadow-sm hover:shadow-xl transition-shadow group" data-aos="fade-up" data-aos-delay="200">
-                    <div class="overflow-hidden rounded-xl mb-6">
-                        <img src="./images/products.jpg" alt="Facial Care" class="w-full h-48 object-cover group-hover:scale-110 transition-transform duration-500">
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-10">
+                    <div class="bg-white p-10 rounded-3xl shadow-sm" data-aos="fade-up" data-aos-delay="100">
+                        <div class="flex text-brand-gold mb-6">★★★★★</div>
+                        <p class="text-gray-600 mb-8 italic">「長年悩んでいた肌荒れが、こちらに通い始めてから嘘のように落ち着きました。自分でも驚いています。」</p>
+                        <div class="flex items-center gap-4">
+                            <div class="w-10 h-10 bg-brand-gold/10 rounded-full flex items-center justify-center font-bold text-brand-gold">M</div>
+                            <p class="text-xs font-bold uppercase tracking-widest">30代 / 会社員</p>
+                        </div>
                     </div>
-                    <h4 class="text-xl font-bold mb-4">フェイシャルケア</h4>
-                    <p class="text-gray-600 text-sm mb-6">最新の肌診断に基づき、最適なトリートメントをご提案。</p>
-                    <p class="text-brand-gold font-serif text-lg">¥15,000 / 75min</p>
-                </div>
-                <!-- Menu Item 3 -->
-                <div class="bg-white p-8 rounded-2xl shadow-sm hover:shadow-xl transition-shadow group" data-aos="fade-up" data-aos-delay="300">
-                    <div class="overflow-hidden rounded-xl mb-6">
-                        <img src="./images/interior.jpg" alt="Body Care" class="w-full h-48 object-cover group-hover:scale-110 transition-transform duration-500">
+                    <div class="bg-white p-10 rounded-3xl shadow-sm" data-aos="fade-up" data-aos-delay="200">
+                        <div class="flex text-brand-gold mb-6">★★★★★</div>
+                        <p class="text-gray-600 mb-8 italic">「完全個室なので、周りを気にせずリラックスできました。施術後のハーブティーも絶品です。」</p>
+                        <div class="flex items-center gap-4">
+                            <div class="w-10 h-10 bg-brand-gold/10 rounded-full flex items-center justify-center font-bold text-brand-gold">K</div>
+                            <p class="text-xs font-bold uppercase tracking-widest">40代 / 主婦</p>
+                        </div>
                     </div>
-                    <h4 class="text-xl font-bold mb-4">トータルボディ</h4>
-                    <p class="text-gray-600 text-sm mb-6">頭の先から足先まで、全身を整える贅沢なコース。</p>
-                    <p class="text-brand-gold font-serif text-lg">¥22,000 / 120min</p>
+                    <div class="bg-white p-10 rounded-3xl shadow-sm" data-aos="fade-up" data-aos-delay="300">
+                        <div class="flex text-brand-gold mb-6">★★★★★</div>
+                        <p class="text-gray-600 mb-8 italic">「技術の高さはもちろんですが、セラピストさんの丁寧なカウンセリングに感動しました。信頼できます。」</p>
+                        <div class="flex items-center gap-4">
+                            <div class="w-10 h-10 bg-brand-gold/10 rounded-full flex items-center justify-center font-bold text-brand-gold">S</div>
+                            <p class="text-xs font-bold uppercase tracking-widest">20代 / 看護師</p>
+                        </div>
+                    </div>
                 </div>
-            </div>
-        </section>
-
-        <!-- Interior (Parallax) -->
-        <section id="interior" class="parallax h-[60vh] flex items-center justify-center" style="background-image: url('./images/interior.jpg');">
-            <div class="bg-white/90 p-12 text-center max-w-2xl mx-6" data-aos="zoom-in">
-                <h3 class="text-3xl font-serif mb-4">静寂に包まれる、<br>至福のひととき。</h3>
-                <p class="text-gray-600">
-                    完全個室のプライベート空間で、誰にも邪魔されることのない時間をお過ごしください。
-                </p>
             </div>
         </section>
 
         <!-- CTA -->
-        <section id="contact" class="py-24 bg-brand-dark text-white text-center">
-            <div class="container mx-auto px-6" data-aos="fade-up">
-                <h3 class="text-4xl font-serif mb-8">体験予約、受付中。</h3>
-                <p class="mb-12 text-gray-400">初めてのお客様には、全メニュー20%OFFの特典をご用意しております。</p>
-                <form class="max-w-md mx-auto space-y-4">
-                    <input type="text" placeholder="お名前" class="w-full px-6 py-4 bg-white/10 rounded-full border border-white/20 focus:border-brand-gold outline-none transition-all">
-                    <input type="email" placeholder="メールアドレス" class="w-full px-6 py-4 bg-white/10 rounded-full border border-white/20 focus:border-brand-gold outline-none transition-all">
-                    <button class="w-full py-4 bg-brand-gold hover:bg-white hover:text-brand-gold text-white font-bold rounded-full transition-all duration-300">空き状況を確認する</button>
-                </form>
+        <section id="contact" class="py-24 bg-brand-dark text-white text-center relative overflow-hidden">
+            <div class="absolute top-0 right-0 w-64 h-64 bg-brand-gold/5 rounded-full blur-3xl translate-x-1/2 -translate-y-1/2"></div>
+            <div class="container mx-auto px-6 relative z-10" data-aos="zoom-in">
+                <h3 class="text-4xl md:text-5xl font-serif mb-8 leading-tight">まずは、体験から。<br>あなたの美しさを引き出します。</h3>
+                <p class="mb-12 text-gray-400 max-w-2xl mx-auto">
+                    現在、大変多くのご予約をいただいております。<br class="hidden md:block">
+                    直近の空き状況は以下のフォームよりお問い合わせください。
+                </p>
+                <div class="max-w-xl mx-auto bg-white/5 backdrop-blur-xl border border-white/10 p-10 rounded-3xl">
+                    <form class="space-y-6">
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                            <input type="text" placeholder="お名前" class="w-full px-6 py-4 bg-white/5 rounded-xl border border-white/10 focus:border-brand-gold outline-none transition-all placeholder:text-gray-500">
+                            <input type="tel" placeholder="電話番号" class="w-full px-6 py-4 bg-white/5 rounded-xl border border-white/10 focus:border-brand-gold outline-none transition-all placeholder:text-gray-500">
+                        </div>
+                        <input type="email" placeholder="メールアドレス" class="w-full px-6 py-4 bg-white/5 rounded-xl border border-white/10 focus:border-brand-gold outline-none transition-all placeholder:text-gray-500">
+                        <select class="w-full px-6 py-4 bg-white/5 rounded-xl border border-white/10 focus:border-brand-gold outline-none transition-all text-gray-400">
+                            <option value="">希望メニューを選択</option>
+                            <option value="aroma">アロマセラピー (¥9,600)</option>
+                            <option value="facial">フェイシャルケア (¥12,000)</option>
+                            <option value="total">トータルケア (¥17,600)</option>
+                        </select>
+                        <button class="w-full py-5 bg-brand-gold hover:bg-white hover:text-brand-gold text-white font-bold rounded-xl transition-all duration-500 shadow-2xl uppercase tracking-widest">空き状況を確認する</button>
+                    </form>
+                    <p class="mt-6 text-xs text-gray-500">※お問い合わせから24時間以内に返信させていただきます。</p>
+                </div>
             </div>
         </section>
 
     </main>
 
     <!-- Footer -->
-    <footer class="py-12 bg-white border-t border-gray-100 text-center">
-        <div class="container mx-auto px-6">
-            <p class="font-serif text-xl text-brand-gold mb-4">BELLEZZA SPA</p>
-            <div class="flex justify-center space-x-6 mb-8 text-sm text-gray-500">
-                <a href="#">INSTAGRAM</a>
-                <a href="#">FACEBOOK</a>
-                <a href="#">LINE</a>
+    <footer class="py-20 bg-white border-t border-gray-100">
+        <div class="container mx-auto px-6 grid grid-cols-1 md:grid-cols-3 gap-12 text-center md:text-left">
+            <div>
+                <p class="font-serif text-2xl text-brand-gold mb-6 tracking-widest">BELLEZZA SPA</p>
+                <p class="text-sm text-gray-500 leading-loose">
+                    東京・青山にある完全個室のエステサロン。<br>
+                    リピート率95%の技術で、あなたの本来の美しさを引き出します。
+                </p>
             </div>
-            <p class="text-xs text-gray-400 tracking-widest">&copy; 2026 BELLEZZA SPA. ALL RIGHTS RESERVED.</p>
+            <div>
+                <h5 class="font-bold text-sm mb-6 tracking-widest">CONTACT</h5>
+                <p class="text-sm text-gray-500 mb-2">東京都港区南青山 0-0-0</p>
+                <p class="text-sm text-gray-500 mb-2">03-0000-0000</p>
+                <p class="text-sm text-gray-500">info@bellezza-spa.com</p>
+            </div>
+            <div>
+                <h5 class="font-bold text-sm mb-6 tracking-widest">SNS</h5>
+                <div class="flex justify-center md:justify-start space-x-6 text-sm text-gray-400">
+                    <a href="#" class="hover:text-brand-gold transition-colors">INSTAGRAM</a>
+                    <a href="#" class="hover:text-brand-gold transition-colors">FACEBOOK</a>
+                    <a href="#" class="hover:text-brand-gold transition-colors">LINE</a>
+                </div>
+            </div>
+        </div>
+        <div class="mt-20 text-center border-t border-gray-50 pt-8">
+            <p class="text-[10px] text-gray-300 tracking-[0.3em]">&copy; 2026 BELLEZZA SPA. ALL RIGHTS RESERVED.</p>
         </div>
     </footer>
 
     <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
     <script>
         AOS.init({
-            duration: 1000,
+            duration: 1200,
             once: true,
+            offset: 200,
+        });
+        
+        // Header transparency on scroll
+        window.addEventListener('scroll', () => {
+            const header = document.querySelector('header');
+            if (window.scrollY > 50) {
+                header.classList.add('bg-white/95', 'shadow-sm');
+                header.classList.remove('bg-white/90');
+            } else {
+                header.classList.remove('bg-white/95', 'shadow-sm');
+                header.classList.add('bg-white/90');
+            }
         });
     </script>
 </body>
